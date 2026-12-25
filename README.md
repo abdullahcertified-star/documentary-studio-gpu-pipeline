@@ -13,7 +13,7 @@ GPU-accelerated documentary video pipeline by **RANAsVFX** using **ModernGL (Ope
   - `rebuild_shifted_mix.py` — fast SFX shift/remux helper for Option 1 `-c copy` holds
   - `research.md`, `script.md`, `script_spoken_roman_urdu.txt`, `prompts_50_images.md`, `timeline.json`, `STATUS.md`
 - **`02-videos/_ledger.md`**: Anti-template ledger tracking completed topics
-- **Studio Guides**: `MASTER-PROMPT.md`, `CLAUDE.md`, `START-HERE.md`
+- **Studio Guides**: `PRODUCTION-PRESET.md` *(exact video format, Roman Urdu script rules, male soothing Google AI Studio voiceover prompt, GPU AMF & Option 2 `faster-whisper` defaults)*, `MASTER-PROMPT.md`, `CLAUDE.md`, `START-HERE.md`
 
 ## Restore on a New PC
 1. Copy `skills-backup/*` into `C:\Users\<USER>\.gemini\config\skills\`.
