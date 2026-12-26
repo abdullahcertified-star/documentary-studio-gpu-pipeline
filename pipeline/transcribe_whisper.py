@@ -40,7 +40,8 @@ def main():
         language=args.language,
         task=args.task,
         beam_size=1,
-        vad_filter=True,
+        vad_filter=False,
+        condition_on_previous_text=False,
         word_timestamps=True,
         initial_prompt=args.prompt or None,
     )
