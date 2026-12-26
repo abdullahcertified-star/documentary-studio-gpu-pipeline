@@ -18,7 +18,9 @@
 
 ## 3. Visuals & Image Prompts
 - **Count:** **50–60 widescreen `16:9` images** (~10–14s avg per scene — **do NOT leave Chapters 8 & 9 sparse!**).
+- **Topic-Specific Visuals:** Always include authentic **brand/subject-specific hero images** (e.g., real studio gates, signage, logo walls, badges, landmarks) so the topic is unmistakable on screen.
 - **Prompt Delivery:** Batches of **10 pics per prompt** (`5–6` copy-paste blocks).
+- **Intro, Time-Jump Cards & Outro (NO Blender):** Use the **Sarajevo-1914 minimalist animated format** directly inside **ModernGL + `h264_amf`** — bare dark charcoal-sepia desk, typed uppercase Courier Prime kicker, huge rolling serif year/title, crisp crimson-red dot, outward-growing hairline rules. **NO `CASE FILE · RANAsVFX ARCHIVES` or channel branding** on Intros or Outros.
 - **Look:** Authentic era-matched archival photography, 35mm film grain, faded Kodachrome/press-photo realism, natural light, **no text, no watermark, no modern objects**.
 - **On-Screen Elements:** Tilted cream-border prints, push-pins, drop shadows, GPU `GL_LINE_STRIP` red strings behind prints, redaction-tape typewriter labels, chapter badges (`CH 01`–`CH 09`), lower-third explanations, cold-open rolling Date Card, historical maps (viewport-clipped), cream-backed double-border rubber stamps, red-pen circles/arrows, strikethrough myth reveals, centered rolling stat cards.
 
