@@ -31,9 +31,9 @@ Match the iconic **Sarajevo 1914** minimalist case-file aesthetic on a **bare da
    - Kicker: `<DATE> · <PLACE>` (types in — **NO** `CASE FILE · RANAsVFX ARCHIVES` or channel branding!)
    - Hero: `<YEAR>.` or `<DOCUMENTARY TITLE>.` + red dot + growing hairline rules
    - Hold `2.0 s` → smooth fade/burn into Scene 01.
-2. **Time-Jump / Flashback Interstitial Cards (`2.5–3.5 s` whenever narration jumps in time):**
-   - Triggered whenever the script jumps forward or backward (e.g., *"chand mahine peeche..."*, *"do saal peeche..."*, *"1980 mein..."*, *"2018 mein..."*).
-   - Bare desk overlay or quick clean transition: previous year rolls → new year + red dot + typed `<MONTH/DATE> · <PLACE>` kicker + hairline rules.
+2. **Date, Old-Time & Day Interstitial Cards (`2.0–3.2 s` — Mandatory Card-First → Photo-Next):**
+   - **Whenever narration mentions ANY date, past/old time, year, specific day, or time of day** (e.g., *"28 June..."*, *"aath June 2021, subah 6 baje..."*, *"teen saal peeche, March 2018..."*, *"chand mahine baad..."*, *"1980 mein..."*), **ALWAYS show the opaque bare dark-desk Sarajevo-1914 card FIRST**, **THEN** cut/fade cleanly to reveal that scene's actual photograph — **never skip the card and never hide/replace the photo**.
+   - Card layout (matching `28 JUNE · SARAJEVO · 11:00` / `1914.`): typed uppercase `Courier Prime` kicker (`<DAY/DATE> · <PLACE> · <TIME>`), huge cream serif hero `<YEAR/TIME>.` (rolling smoothly from previous year → target year when jumping in time), crimson-red circular dot `#B8262B` popping in on landing, and symmetrical outward-growing hairline rules.
 3. **Ending Outro (`4.5–6.0 s` after the final spoken sentence):**
    - Kicker: `<SHORT STATUS / DATE>` (e.g., `24 NOVEMBER 2014` or `1953 – 2013` — **NO** `CASE FILE · RANAsVFX ARCHIVES` or channel branding!)
    - Hero: `<YEAR SPAN>.` or `<CLOSING TITLE>.` + red dot + growing hairline rules
