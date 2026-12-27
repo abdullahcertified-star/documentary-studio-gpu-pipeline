@@ -47,3 +47,12 @@ Match the iconic **Sarajevo 1914** minimalist case-file aesthetic on a **bare da
 - **NO Blender** — render Intros, Time-Jump Cards, and Outros directly inside the **ModernGL (`OpenGL 3.30`)** overlay pipeline (dirty-flag cached RGBA texture) paired with **AMD `h264_amf vbr_peak 6M`, `yuv420p`**, `1920×1080`, `30 fps`.
 - **NO channel branding** (`CASE FILE · RANAsVFX ARCHIVES` or studio name) on Intros or Outros — keep only the real date/place/year/title + crimson dot + growing hairline rules.
 - **Topic-specific hero images & famous names:** Always include a dedicated set of authentic subject/brand-specific visuals **AND** depict famous names, agencies, platforms, brands, or iconic places directly in the image whenever they appear in the script (e.g., `Hansa Market`, `AlphaBay`, `Silk Road`, `Europol`, `FBI`, `Tor Browser`, `Bitcoin`, `Sony Pictures` gate/logo/signage, etc.) so every key name mentioned in narration is unmistakably recognizable on screen.
+
+## Map Clarity & Never-Hide-Photos Rule (Mandatory)
+1. **NEVER hide or replace a scene's photo with a map!** Whenever a scene triggers a map beat, show **BOTH**:
+   - **First:** the animated map (`~2.8–3.5s`, or first ~45% of the scene), **THEN** smoothly cut/fade to that scene's actual photograph for the remaining duration so every single generated image is visibly shown on screen.
+2. **Make every map crystal-clear and easy to understand at a glance:**
+   - **High-contrast ocean vs. land:** clearly distinct slate/navy ocean (or clean archival parchment sea) with bright, crisp coastlines and thick country borders so continents pop immediately.
+   - **Highlighted target countries** in distinct warm cream/amber/crimson fills with a **clean bottom-left/top-right legend**.
+   - **Numbered sequence pins (`1`, `2`, `3`, `4`…)** + directional **arrowheads** on curved route arcs + bold non-overlapping labels (`>=20px`) with dark backing plates.
+   - **No muddy low-contrast brown-on-brown maps** and **no bleeding overlays** outside the map border.
