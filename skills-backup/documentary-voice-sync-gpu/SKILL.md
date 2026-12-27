@@ -21,6 +21,7 @@ Always choose the right workflow based on how many scenes are out of sync, and *
   - Use `vbr_peak` (`6M`), not `cqp`, when live film grain is active.
 - **Do NOT put `vflip` on FFmpeg** unless the OpenGL FBO is upside-down; verify 1 frame right-side-up after rendering.
 - **Audio SFX Default:** Skip looping `projector` ("tape recorder") noise. Keep all other SFX (`key0-3`, `carriage`, `paper`, `whip`, `pen`, `string`, `stamp`, `boom`, `plane`, `tick`), normalized to `-17 LUFS / -1.5 dBTP`.
+- **Background Music Default (when provided):** Loop cleanly with the **last 10 seconds trimmed**, mixed softly at **`-24 dB`** (`4s` fade-in, `6s` fade-out) beneath narration and SFX.
 
 ---
 

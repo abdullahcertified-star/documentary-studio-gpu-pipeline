@@ -51,8 +51,10 @@ Match the iconic **Sarajevo 1914** minimalist case-file aesthetic on a **bare da
 ## Map Clarity & Never-Hide-Photos Rule (Mandatory)
 1. **NEVER hide or replace a scene's photo with a map!** Whenever a scene triggers a map beat, show **BOTH**:
    - **First:** the animated map (`~2.8–3.5s`, or first ~45% of the scene), **THEN** smoothly cut/fade to that scene's actual photograph for the remaining duration so every single generated image is visibly shown on screen.
-2. **Make every map crystal-clear and easy to understand at a glance:**
-   - **High-contrast ocean vs. land:** clearly distinct slate/navy ocean (or clean archival parchment sea) with bright, crisp coastlines and thick country borders so continents pop immediately.
-   - **Highlighted target countries** in distinct warm cream/amber/crimson fills with a **clean bottom-left/top-right legend**.
-   - **Numbered sequence pins (`1`, `2`, `3`, `4`…)** + directional **arrowheads** on curved route arcs + bold non-overlapping labels (`>=20px`) with dark backing plates.
-   - **No muddy low-contrast brown-on-brown maps** and **no bleeding overlays** outside the map border.
+2. **Sarajevo-1914 Glowing Archival Map Style (Mandatory Visual Look):**
+   - **Tight regional zoom** whenever possible so target countries fill the frame dramatically (use full world zoom only for multi-continent routes).
+   - **Textured warm parchment land** (`paper.jpg` grain overlaid) vs. **deep dark charcoal-sepia ocean (`#1C1814`)** with heavy dark vignette.
+   - **Glowing colored country fills with soft outer halo/blur:** primary/attacker/key region in **glowing crimson-red** (`#C82D2E` translucent fill + Gaussian outer glow) and secondary/target/allied region in **glowing steel-blue** (`#5C82A8` translucent fill + soft outer glow).
+   - **Bold directional arrows & dashed curved paths** with crisp arrowheads, clean city labels (`VIENNA`, `Sarajevo`, `Belgrade`) printed straight on the map, and **typed red/black redaction-tape callouts** (`JULY 28: WAR ON SERBI_`) pointing right at the active move.
+3. **Sarajevo-1914 Explanation Text on Photos:**
+   - Place crisp **stacked redaction-tape labels** (red for key alerts/names, dark charcoal for context/date), **short callout pointers**, and a **clean lower-third explanation strip** directly on photos so every beat is effortlessly clear even without audio.
