@@ -1,9 +1,9 @@
 ---
 name: documentary-voice-sync-gpu
-description: Syncs documentary scenes and SFX to voiceover with mandatory GPU acceleration. Use Option 2 (faster-whisper word-level alignment + 1 GPU render) for full-video sync with zero freeze frames, or Option 1 (FFmpeg -c copy stream-copy splicing + shifted SFX remux) for 10-30 second fixes on 1-3 specific timestamps.
+description: Syncs documentary scenes and SFX to voiceover with mandatory GPU acceleration, engaging Sadaltager / Gemini 3.8 Flash Lite TTS pacing, BGM tension dips before major twists, proportional image density, and Option 2 (faster-whisper) / Option 1 (-c copy splice) workflows.
 ---
 
-# Documentary Voice Sync (GPU Mandatory)
+# Documentary Voice Sync & Pacing (GPU Mandatory — v2)
 
 Always choose the right workflow based on how many scenes are out of sync, and **always use GPU acceleration** (ModernGL OpenGL 3.30 + FFmpeg `h264_amf` on AMD RX 580; `h264_nvenc` on NVIDIA).
 
@@ -13,7 +13,22 @@ Always choose the right workflow based on how many scenes are out of sync, and *
 
 ---
 
-## Mandatory GPU Rules
+## Engaging Voiceover Pacing (`Sadaltager` / `Gemini 3.8 Flash Lite TTS`)
+- **Mix sentence lengths:** Pair **15–20 word storytelling lines** with **ultra-short 2–4 word punchlines** (e.g. `"Na website. Na password. Sirf ek number."`) so TTS pauses dramatically.
+- **Micro-cliffhangers / curiosity pivots** every **60–90 seconds**, plus a **1-line act re-hook / reset** every **~3–4 minutes**.
+- **Second-person `"you"` moments:** Naturally weave viewer immersion (`"Sochiye — aap raat ke do baje..."`).
+- **Dramatic punctuation:** Use em-dashes (`—`), ellipses (`...`), and blank lines right before big reveals, dates, and quotes.
+- **Close with 1 crisp debate question** right before the minimalist Sarajevo-1914 outro card.
+- **Default Google AI Studio Style Prompt:**
+  `"Deep, calm, suspenseful documentary storyteller. Slow down slightly on dates, codes, and quotes. Natural crisp pauses on periods and ellipses. Subtle curiosity and tension — conversational everyday Roman Urdu, never robotic or rushed."`
+
+## Proportional Image Density
+- **Cold Open (30–60s) & Climax:** **`~5–7s` per image** (6–8 rapid visuals in the cold open matching exact bold spoken phrases/logos).
+- **Body Acts:** **`~9–12s` per image**.
+
+---
+
+## Mandatory GPU & Audio Rules
 - **Never** use CPU software encoding (`libx264`) or full-video `-filter_complex` re-encodes when a stream-copy splice works.
 - **AMD GPUs (e.g., RX 580 2048SP):**
   - Video render: ModernGL (`OpenGL 3.30`) + FFmpeg `-vf "format=yuv420p" -c:v h264_amf -quality quality -rc vbr_peak -b:v 6M -maxrate 8M -bufsize 12M -movflags +faststart`.
@@ -22,6 +37,7 @@ Always choose the right workflow based on how many scenes are out of sync, and *
 - **Do NOT put `vflip` on FFmpeg** unless the OpenGL FBO is upside-down; verify 1 frame right-side-up after rendering.
 - **Audio SFX Default:** Skip looping `projector` ("tape recorder") noise. Keep all other SFX (`key0-3`, `carriage`, `paper`, `whip`, `pen`, `string`, `stamp`, `boom`, `plane`, `tick`), normalized to `-17 LUFS / -1.5 dBTP`.
 - **Background Music Default (when provided):** Loop cleanly with the **last 10 seconds trimmed**, mixed softly at **`-24 dB`** (`4s` fade-in, `6s` fade-out) beneath narration and SFX.
+- **Tension Dips (Mandatory Polish):** Apply brief **BGM/SFX tension dips** (subtle drop ~`-6 dB` for `1.2–2.0s` right before major twists/reveals, never wall-to-wall identical transitions).
 
 ---
 
@@ -33,8 +49,9 @@ Use when drift affects the whole video (e.g., dramatic TTS pauses causing scenes
    - Align every script line / scene boundary to the **actual spoken words** (never estimate globally by character count across a long TTS file).
 2. **Update `timeline.json`:**
    - Set each scene's `t0` / `t1` right before the first spoken word of that scene.
-3. **Rebuild `mix.wav` (SFX matched to new cuts, NO `projector` noise):**
+3. **Rebuild `mix.wav` (SFX matched to new cuts, brief tension dips before major reveals, NO `projector` noise):**
    - Place `paper`, `whip`, `key0-3`, `carriage`, `stamp`, `boom`, `pen`, `string`, `tick` at the updated `timeline.json` timestamps.
+   - Mix `background music.mp3` (last 10s trimmed, `-24 dB`, `4s` fade-in, `6s` fade-out, brief tension dips before major twists).
    - Normalize via FFmpeg `loudnorm=I=-17:TP=-1.5:LRA=11`.
 4. **One clean GPU render (~7 min for 13 min @ 1080p30 on RX 580):**
    - Render via ModernGL + `h264_amf` (`vbr_peak 6M`, `yuv420p`).
