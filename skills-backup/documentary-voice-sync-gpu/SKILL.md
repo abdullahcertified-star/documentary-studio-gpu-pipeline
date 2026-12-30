@@ -13,14 +13,12 @@ Always choose the right workflow based on how many scenes are out of sync, and *
 
 ---
 
-## Engaging Voiceover Pacing (`Sadaltager` / `Gemini 3.8 Flash Lite TTS`)
-- **Mix sentence lengths:** Pair **15–20 word storytelling lines** with **ultra-short 2–4 word punchlines** (e.g. `"Na website. Na password. Sirf ek number."`) so TTS pauses dramatically.
-- **Micro-cliffhangers / curiosity pivots** every **60–90 seconds**, plus a **1-line act re-hook / reset** every **~3–4 minutes**.
-- **Second-person `"you"` moments:** Naturally weave viewer immersion (`"Sochiye — aap raat ke do baje..."`).
-- **Dramatic punctuation:** Use em-dashes (`—`), ellipses (`...`), and blank lines right before big reveals, dates, and quotes.
-- **Close with 1 crisp debate question** right before the minimalist Sarajevo-1914 outro card.
+## Voiceover Style & Pacing (Proven Previous-Video Default — `Sadaltager`)
+- **Smooth, natural investigative documentary flow:** Write clean, calm, authoritative everyday Roman Urdu — matching **Project Azorian (1974)** and **Operation Trojan Shield / ANOM (2021)**. Avoid overly theatrical `"Click."` / `"Tring..."` sound effects in text, excessive ellipses, or choppy fragmented lines.
+- **No raw hashes / ciphertext read aloud:** NEVER include ugly raw cipher strings (`lxxt>...`), long PGP key IDs (`7A35090F`), or gibberish tokens in spoken scripts — describe them naturally and display exact hashes/IDs cleanly via `render_gl.py` on-screen overlays.
+- **Aligned strictly to image prompts:** Structure every paragraph chronologically to match the exact visual batches so every spoken moment lands cleanly on its image.
 - **Default Google AI Studio Style Prompt:**
-  `"Deep, calm, suspenseful documentary storyteller. Slow down slightly on dates, codes, and quotes. Natural crisp pauses on periods and ellipses. Subtle curiosity and tension — conversational everyday Roman Urdu, never robotic or rushed."`
+  `"Calm, deep, authoritative investigative documentary narrator. Measured suspenseful pacing, crisp pronunciation, subtle dramatic pauses before dates and big reveals. Natural everyday Roman Urdu delivery, zero hype or shouting."`
 
 ## Proportional Image Density
 - **Cold Open (30–60s) & Climax:** **`~5–7s` per image** (6–8 rapid visuals in the cold open matching exact bold spoken phrases/logos).
