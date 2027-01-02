@@ -34,6 +34,7 @@ Permanent studio split:
 
 ## Mandatory HCI & Platform Safe Zones (`1080×1920`)
 - **Top HUD / Explainer Zone:** Starts at `y = 190` (clears phone notches & "Following · For You" tabs).
+- **Zero-Blink Caption Transitions (Mandatory):** Never preview/fade in the next scene's caption (`capB`) during `u_mix` cross-dissolves (resets `inA` to `0` on scene cut and causes a blink/double-flash). Always fade `capA` smoothly out before the cut and set `capB = 0.0` so each caption slides in **once, cleanly** on its own scene.
 - **Bottom Caption Stack (Lifted +130px):**
   - Act Dots: `H - 498`
   - Serif Title: `H - 450`
