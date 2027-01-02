@@ -10,7 +10,10 @@ Permanent studio split:
 - **Full Long YouTube Documentaries (`16:9`, 10–20 min):** Sarajevo-1914 archival dossier desk (`dossier-title-and-timecards` + `documentary-voice-sync-gpu`).
 
 ## Mandatory Sync & Audio Rules
-1. **Option 2 (`faster-whisper`) ONLY** (`F:\jarvis\.venv\Scripts\python.exe pipeline\transcribe_whisper.py --wav ... --out-dir ...`). Never rely solely on `silencedetect`.
+1. **Option 2 (`faster-whisper` + `silencedetect` + Contact-Sheet Visual Check):**
+   - Transcribe with `F:\jarvis\.venv\Scripts\python.exe pipeline\transcribe_whisper.py --wav ... --out-dir ...`.
+   - Always generate a labeled `contact_sheet.jpg` of all scene images and inspect it visually **before** finalizing `SCENES` (never trust filenames blindly).
+   - Cross-check every `faster-whisper` spoken-keyword timestamp against FFmpeg `silencedetect` pause boundaries so every scene lands on the exact spoken phrase with zero early/late drift.
 2. **NO transition whoosh (`"sheeee"`) SFX** between images.
 3. **Subtle Studio SFX Only:** Soft deep sub-bass booms on 3–5 major reveals + delicate crystalline digital/quantum ticks on tech/physics beats.
 4. **BGM Default:** `background music.mp3` with **last 10 seconds trimmed**, **`-24 dB`**, `4s` fade-in, `6s` fade-out, brief **`-6 dB` tension dip** right before the closing question, normalized **`-17 LUFS / -1.5 dBTP`**.
